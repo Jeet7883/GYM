@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JFC - Jeet Fitness Club</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+background:rgba(0,0,0,.9);
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:800;
+color:#ff3c00;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ff3c00;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=2070&auto=format&fit=crop');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:65px;
+font-weight:800;
+}
+
+.hero-content span{
+color:#ff3c00;
+}
+
+.hero-content p{
+margin:20px auto;
+max-width:700px;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 35px;
+background:#ff3c00;
+color:white;
+text-decoration:none;
+border-radius:40px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+}
+
+section{
+padding:90px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#ff3c00;
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about-text h3{
+font-size:35px;
+margin-bottom:15px;
+}
+
+.about-text p{
+line-height:1.8;
+color:#ccc;
+}
+
+.plans{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.plan{
+background:#181818;
+padding:35px;
+border-radius:20px;
+text-align:center;
+transition:.3s;
+}
+
+.plan:hover{
+transform:translateY(-10px);
+}
+
+.plan h3{
+font-size:30px;
+color:#ff3c00;
+}
+
+.price{
+font-size:45px;
+font-weight:700;
+margin:15px 0;
+}
+
+.plan ul{
+list-style:none;
+margin:20px 0;
+}
+
+.plan li{
+padding:8px;
+color:#ccc;
+}
+
+.trainers{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.trainer{
+background:#181818;
+border-radius:20px;
+overflow:hidden;
+text-align:center;
+}
+
+.trainer img{
+width:100%;
+height:300px;
+object-fit:cover;
+}
+
+.trainer h3{
+margin:15px 0;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:15px 0;
+font-size:18px;
+}
+
+footer{
+background:black;
+padding:25px;
+text-align:center;
+color:#aaa;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:30px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+font-size:42px;
+}
+
+.about{
+grid-template-columns:1fr;
+}
+
+nav{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">JFC</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#plans">Plans</a>
+<a href="#trainers">Trainers</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>WELCOME TO <span>JFC</span></h1>
+<p>
+JEET FITNESS CLUB - Build Strength, Gain Confidence and Transform Your Body With Professional Training.
+</p>
+
+<a href="#plans" class="btn">Join Now</a>
+</div>
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=1974&auto=format&fit=crop">
+
+<div class="about-text">
+
+<h3>Jeet Fitness Club</h3>
+
+<p>
+At JFC, we believe fitness is a lifestyle. Our gym offers world-class equipment, expert trainers, personalized workout plans and a motivating environment to help you achieve your fitness goals.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="plans">
+
+<h2 class="section-title">Membership Plans</h2>
+
+<div class="plans">
+
+<div class="plan">
+<h3>Monthly</h3>
+<div class="price">₹999</div>
+<ul>
+<li>Gym Access</li>
+<li>Cardio Area</li>
+<li>Locker Facility</li>
+</ul>
+<a href="#" class="btn">Join</a>
+</div>
+
+<div class="plan">
+<h3>Quarterly</h3>
+<div class="price">₹2499</div>
+<ul>
+<li>Full Access</li>
+<li>Trainer Guidance</li>
+<li>Diet Tips</li>
+</ul>
+<a href="#" class="btn">Join</a>
+</div>
+
+<div class="plan">
+<h3>Yearly</h3>
+<div class="price">₹7999</div>
+<ul>
+<li>Unlimited Access</li>
+<li>Personal Support</li>
+<li>Fitness Assessment</li>
+</ul>
+<a href="#" class="btn">Join</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="trainers">
+
+<h2 class="section-title">Our Trainers</h2>
+
+<div class="trainers">
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=1974&auto=format&fit=crop">
+<h3>Rahul Singh</h3>
+<p>Strength Coach</p>
+</div>
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=1974&auto=format&fit=crop">
+<h3>Amit Sharma</h3>
+<p>Fitness Trainer</p>
+</div>
+
+<div class="trainer">
+<img src="https://images.unsplash.com/photo-1594737625785-a6cbdabd333c?q=80&w=1974&auto=format&fit=crop">
+<h3>Priya Verma</h3>
+<p>Yoga Expert</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2 class="section-title">Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=1974&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1571019613914-85f342c55f55?q=80&w=1974&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=1974&auto=format&fit=crop">
+
+<img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=1974&auto=format&fit=crop">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<p>📍 Jeet Fitness Club</p>
+
+<p>📞 +91 8882060745</p>
+
+<p>✉️ info.jfcgym@gmail.com</p>
+
+<a href="#" class="btn">Get Membership</a>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 JFC - Jeet Fitness Club. All Rights Reserved.
+
+</footer>
+
+<a class="whatsapp" href="https://wa.me/919876543210" target="_blank">
+W
+</a>
+
+</body>
+</html>
